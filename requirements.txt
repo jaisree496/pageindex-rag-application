@@ -1,0 +1,4 @@
+streamlit
+pageindex
+python-dotenv
+requests
